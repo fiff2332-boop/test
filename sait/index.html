@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Бизнес-информатика в ПГУПС | Цифровые технологии в бизнесе</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+   
+    :root { --green: #10b981; }
+   
+    * { font-family: 'Inter', system-ui, sans-serif; }
+   
+    .hero-bg {
+      background: linear-gradient(rgba(0,0,0,0.75), rgba(0,0,0,0.75)),
+                  url('pgups.jpg') center/cover no-repeat fixed;
+    }
+   
+    @keyframes fadeInUp {
+      from { opacity: 0; transform: translateY(40px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    .animate-fade-in-up { animation: fadeInUp 0.8s ease forwards; }
+   
+    .booklet-card {
+      border: 3px solid #10b981;
+      border-radius: 28px;
+      box-shadow: 0 20px 30px -10px rgb(16 185 129 / 0.15);
+      transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+      background: white;
+      overflow: hidden;
+    }
+    .booklet-card:hover {
+      transform: translateY(-12px);
+      box-shadow: 0 30px 50px -12px rgb(16 185 129 / 0.25);
+    }
+   
+    .qr-placeholder {
+      border: 4px dashed #10b981;
+      background: linear-gradient(145deg, #f8fff9, #ecfdf0);
+    }
+
+    /* Стили только для блока с профессиями */
+    .job-card {
+      border: 2px solid #10b981;
+      border-radius: 20px;
+      transition: all 0.3s ease;
+    }
+    .job-card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 15px 25px -8px rgb(16 185 129 / 0.25);
+    }
+  </style>
+</head>
+<body class="font-sans">
+  <!-- ПЕРВЫЙ ПРОКРУТ — ГЕРО -->
+  <header class="hero-bg text-white py-32 min-h-screen flex items-center relative overflow-hidden">
+    <div class="max-w-6xl mx-auto px-6 text-center z-10">
+      <img src="ПГУПС-лого.jpg" alt="ПГУПС" class="mx-auto mb-10 h-28 bg-white p-3 rounded-3xl shadow-2xl">
+      <h1 class="text-6xl md:text-7xl font-bold mb-4 tracking-tighter drop-shadow-xl">
+        Бизнес-информатика в ПГУПС
+      </h1>
+      <p class="text-3xl md:text-4xl mb-6 text-emerald-300 font-medium drop-shadow-md">
+        Цифровые технологии в экономике и бизнесе
+      </p>
+      <p class="text-xl md:text-2xl max-w-2xl mx-auto mb-12 text-white/90 drop-shadow-md">
+        Стань специалистом на стыке IT и бизнеса. Высокий спрос,
+        зарплата от 120 тыс. и практика с 1 курса
+      </p>
+      <a href="#zayavka" class="btn-green text-white font-semibold text-2xl px-16 py-6 rounded-3xl inline-flex items-center gap-3 hover:scale-110 transition-all duration-300 shadow-xl">
+        Поступить в 2026 году <span class="text-xl">→</span>
+      </a>
+    </div>
+    <div class="absolute inset-0 bg-gradient-to-b from-black/30 via-transparent to-black/40 pointer-events-none"></div>
+  </header>
+
+  <!-- ВТОРОЙ ПРОКРУТ — НОВАЯ ВЕРСИЯ (максимально привлекательная) -->
+  <section class="py-24 bg-white">
+    <div class="max-w-7xl mx-auto px-6">
+     
+      <h2 class="text-5xl font-bold text-center mb-16 text-emerald-900 tracking-tight">
+        Почему стоит поступить именно сюда?
+      </h2>
+      <div class="grid md:grid-cols-3 gap-8">
+       
+        <!-- 1-й блок — ВОЗМОЖНОСТИ (стилизован по новому скриншоту) -->
+        <!-- 1-й блок — Возможности (чемодан убран) -->
+        <div class="booklet-card p-9 flex flex-col h-full">
+          <h3 class="text-2xl font-bold text-emerald-900 mb-8 text-center">Возможности</h3>
+         
+          <p class="text-gray-700 mb-8 text-lg">
+            Специалисты по бизнес-информатике могут найти работу в различных секторах экономики и типах организаций.
+          </p>
+          <p class="text-gray-700 mb-10">
+            Это возможно благодаря полученным знаниям в области информационных технологий, анализа данных и бизнес-процессов, а также финансового и управленческого учёта.
+          </p>
+         
+          <div class="flex-1">
+            <h4 class="font-semibold text-emerald-900 mb-5">Обучение построено по модульному принципу в трёх основных направлениях:</h4>
+            <ul class="space-y-5">
+              <li class="flex items-start gap-3"><i class="fas fa-check text-emerald-500 text-2xl mt-0.5"></i>цифровая экономика</li>
+              <li class="flex items-start gap-3"><i class="fas fa-check text-emerald-500 text-2xl mt-0.5"></i>стратегическое управление бизнес-процессами и данными</li>
+              <li class="flex items-start gap-3"><i class="fas fa-check text-emerald-500 text-2xl mt-0.5"></i>информационные технологии</li>
+            </ul>
+          </div>
+         
+          <div class="mt-auto pt-8 border-t border-emerald-100 flex items-center gap-6">
+            <!-- МЕСТО ДЛЯ ТВОЕЙ ИКОНКИ 1С (замени src на свой файл) -->
+            <div class="flex-shrink-0">
+              <img src="1с.png"
+                   alt="1С"
+                   class="w-16 h-16 object-contain">
+            </div>
+           
+            <p class="font-medium text-lg leading-tight">
+              Особое внимание уделено изучению продуктов 1С
+            </p>
+          </div>
+        </div>
+        <!-- 2-й блок — УСЛОВИЯ ПОСТУПЛЕНИЯ (с 14 бюджетными местами) -->
+        <div class="booklet-card p-9 flex flex-col h-full">
+          <h3 class="text-2xl font-bold text-emerald-900 mb-8 text-center">
+            Условия поступления
+          </h3>
+         
+          <div class="mb-8">
+            <p class="font-semibold text-emerald-800 mb-4">Обязательные предметы:</p>
+            <div class="space-y-4">
+              <div class="flex items-start gap-3">
+                <i class="fas fa-arrow-right text-orange-500 text-2xl mt-0.5"></i>
+                <div>
+                  <p class="font-medium">русский язык</p>
+                  <p class="text-sm text-gray-500">(минимальный балл — 36)</p>
+                </div>
+              </div>
+              <div class="flex items-start gap-3">
+                <i class="fas fa-arrow-right text-orange-500 text-2xl mt-0.5"></i>
+                <div>
+                  <p class="font-medium">математика (профильная)</p>
+                  <p class="text-sm text-gray-500">(минимальный балл — 27)</p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div>
+            <p class="font-semibold text-emerald-800 mb-4">Предметы по выбору:</p>
+            <div class="space-y-4">
+              <div class="flex items-start gap-3">
+                <i class="fas fa-arrow-right text-orange-500 text-2xl mt-0.5"></i>
+                <div>
+                  <p class="font-medium">обществознание</p>
+                  <p class="text-sm text-gray-500">(минимальный балл — 42)</p>
+                </div>
+              </div>
+              <div class="flex items-start gap-3">
+                <i class="fas fa-arrow-right text-orange-500 text-2xl mt-0.5"></i>
+                <div>
+                  <p class="font-medium">информатика</p>
+                  <p class="text-sm text-gray-500">(минимальный балл — 40)</p>
+                </div>
+              </div>
+            </div>
+          </div>
+         
+          <div class="mt-auto pt-8 text-center bg-emerald-50 rounded-2xl p-5 text-emerald-700 font-medium">
+            14 бюджетных мест в 2026 году!<br>
+            <span class="text-sm">Конкурс минимальный — поступить реально</span>
+          </div>
+        </div>
+        <!-- 3-й блок — НОВОСТИ (QR-коды) -->
+        <div class="booklet-card p-9 flex flex-col h-full text-center">
+          <h3 class="text-2xl font-bold text-emerald-900 mb-8">Новости</h3>
+         
+          <p class="text-xl font-medium text-emerald-900 leading-tight mb-8">
+            Чтобы всегда быть на связи и ничего не пропускать —<br>присоединяйся к официальной группе ВК
+          </p>
+         
+          <div class="flex-1 flex flex-col items-center justify-center">
+            <div class="qr-placeholder w-64 h-64 md:w-72 md:h-72 rounded-3xl flex items-center justify-center mx-auto mb-6 shadow-inner">
+              <!-- ← ВСТАВЬ СВОЮ ФОТОГРАФИЮ С QR-КОДАМИ -->
+              <img src="qr.jpg" alt="QR-коды ВК и Max-канал" class="w-full h-full object-contain rounded-3xl">
+            </div>
+          </div>
+         
+          <p class="text-emerald-700 font-semibold mt-auto pt-6">
+           
+          </p>
+        </div>
+      </div>
+
+      <!-- === БЛОК С ПРОФЕССИЯМИ (добавлен точно как просил) === -->
+      <div class="mt-20">
+        <h3 class="text-4xl font-bold text-center mb-12 text-emerald-900">
+          По окончании обучения выпускники <br> могут работать на должностях:
+        </h3>
+        
+        <div class="grid md:grid-cols-3 gap-6">
+          <div class="job-card bg-white p-6 flex items-center gap-4">
+            <i class="fas fa-arrow-right text-emerald-500 text-3xl"></i>
+            <div>
+              <p class="font-semibold text-lg">Руководитель ИТ-проектов</p>
+              <p class="text-emerald-600">з/п от 170 000 рублей</p>
+            </div>
+          </div>
+          <div class="job-card bg-white p-6 flex items-center gap-4">
+            <i class="fas fa-arrow-right text-emerald-500 text-3xl"></i>
+            <div>
+              <p class="font-semibold text-lg">Бизнес-аналитик</p>
+              <p class="text-emerald-600">з/п от 110 000 рублей</p>
+            </div>
+          </div>
+          <div class="job-card bg-white p-6 flex items-center gap-4">
+            <i class="fas fa-arrow-right text-emerald-500 text-3xl"></i>
+            <div>
+              <p class="font-semibold text-lg">Системный аналитик</p>
+              <p class="text-emerald-600">з/п от 170 000 рублей</p>
+            </div>
+          </div>
+          <div class="job-card bg-white p-6 flex items-center gap-4">
+            <i class="fas fa-arrow-right text-emerald-500 text-3xl"></i>
+            <div>
+              <p class="font-semibold text-lg">Продакт-менеджер</p>
+              <p class="text-emerald-600">з/п от 170 000 рублей</p>
+            </div>
+          </div>
+          <div class="job-card bg-white p-6 flex items-center gap-4">
+            <i class="fas fa-arrow-right text-emerald-500 text-3xl"></i>
+            <div>
+              <p class="font-semibold text-lg">Менеджер по стратегическому планированию</p>
+              <p class="text-emerald-600">з/п от 140 000 рублей</p>
+            </div>
+          </div>
+          <div class="job-card bg-white p-6 flex items-center gap-4">
+            <i class="fas fa-arrow-right text-emerald-500 text-3xl"></i>
+            <div>
+              <p class="font-semibold text-lg">Аудитор</p>
+              <p class="text-emerald-600">з/п от 120 000 рублей</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- === КОНЕЦ БЛОКА С ПРОФЕССИЯМИ === -->
+
+    </div>
+  </section>
+
+<!-- ФОРМА (обновлённая с AJAX) -->
+  <section id="zayavka" class="bg-[#0a5c3d] py-24 text-white">
+    <div class="max-w-2xl mx-auto px-6 text-center">
+      <h2 class="text-5xl font-bold mb-3">Готов стать специалистом будущего?</h2>
+      <p class="text-2xl mb-12">Оставь заявку — ответим за 5 минут</p>
+      
+      <form id="application-form" class="space-y-6">
+        <input type="text" name="name" placeholder="Твоё имя" required class="w-full bg-white text-gray-900 placeholder:text-gray-500 rounded-3xl px-8 py-5 text-lg focus:outline-none focus:ring-4 focus:ring-emerald-400">
+        <input type="tel" name="phone" placeholder="Телефон" required class="w-full bg-white text-gray-900 placeholder:text-gray-500 rounded-3xl px-8 py-5 text-lg focus:outline-none focus:ring-4 focus:ring-emerald-400">
+        <input type="email" name="email" placeholder="E-mail" required class="w-full bg-white text-gray-900 placeholder:text-gray-500 rounded-3xl px-8 py-5 text-lg focus:outline-none focus:ring-4 focus:ring-emerald-400">
+        <input type="hidden" name="_subject" value="Новая заявка с лендинга Бизнес-информатика!">
+        
+        <button type="submit" class="w-full bg-[#10b981] hover:bg-[#059669] transition-all py-6 text-xl font-semibold rounded-3xl shadow-xl">
+          Отправить заявку
+        </button>
+      </form>
+    </div>
+  </section>
+
+  <!-- ФУТЕР (без изменений) -->
+  <footer class="bg-[#0a2f1f] text-white py-8 text-center">
+    <p class="text-lg">ПГУПС • priem@pgups.ru • +7 (812) 310-25-21</p>
+    <p class="text-sm mt-3 opacity-70">© 2026 Лендинг создан специально для абитуриентов Бизнес-информатики</p>
+  </footer>
+
+  <script>
+    const form = document.getElementById('application-form');
+    
+    form.addEventListener('submit', async function(e) {
+      e.preventDefault();
+      
+      const submitBtn = form.querySelector('button');
+      const originalText = submitBtn.textContent;
+      submitBtn.textContent = 'Отправляем...';
+      submitBtn.disabled = true;
+
+      try {
+        const response = await fetch('https://formspree.io/f/mojpyygw', {
+          method: 'POST',
+          body: new FormData(form),
+          headers: { 'Accept': 'application/json' }
+        });
+
+        if (response.ok) {
+          // Успешное уведомление
+          const notif = document.createElement('div');
+          notif.className = 'fixed bottom-8 right-8 bg-emerald-600 text-white px-8 py-5 rounded-3xl shadow-2xl flex items-center gap-4 z-[9999]';
+          notif.innerHTML = `✅ <div><p class="font-semibold">Заявка отправлена!</p><p class="text-sm">Мы свяжемся с тобой в ближайшее время</p></div>`;
+          document.body.appendChild(notif);
+          
+          setTimeout(() => notif.remove(), 5000);
+          form.reset();
+        } else {
+          alert('Ошибка отправки. Попробуй ещё раз.');
+        }
+      } catch (err) {
+        alert('Не удалось отправить заявку. Проверь интернет.');
+      }
+
+      submitBtn.textContent = originalText;
+      submitBtn.disabled = false;
+    });
+  </script>
+</body>
+</html>
